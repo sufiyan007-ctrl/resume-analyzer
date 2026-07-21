@@ -1,0 +1,6 @@
+{
+  "name": "Resume Analyzer",
+  "description": "An AI-powered application that compares resumes with job descriptions to calculate ATS match scores and provide optimization feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
